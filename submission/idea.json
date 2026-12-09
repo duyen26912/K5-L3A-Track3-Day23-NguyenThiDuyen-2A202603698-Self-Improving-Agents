@@ -1,8 +1,8 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "v0 chỉ sửa trường hợp được báo mà bỏ qua yêu cầu biên ghi trong issue (input rỗng, size hoặc window không hợp lệ, thứ tự xuất hiện), nên qua test visible nhưng trượt evaluator. Ba bài chunk đều trượt với tag edge_empty dù issue ghi rõ 'Reject empty input and nonpositive size'.",
+  "lesson": "When splitting items into batches, keep the final partial batch and raise ValueError for empty input or a nonpositive size. For rolling means, raise ValueError when the window is nonpositive or longer than the input, including empty input. When removing duplicates, keep the first occurrence in encounter order instead of sorting, and support list items.",
+  "evidence_task_ids": ["dev-chunk-50ce085b3a", "dev-chunk-5a0b7d48d0", "dev-chunk-f227677edf"],
+  "predicted_delta_pp": 15,
+  "predicted_token_change_pct": 8
 }
